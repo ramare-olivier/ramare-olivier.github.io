@@ -268,6 +268,8 @@ li.preprint {
     background:#F3F3D3;
 }
 
+
+
 li.software {   
  /*--   background:#87edc0; 
     background:#dce8e3; --*/
@@ -312,6 +314,16 @@ li.paper div.resumecontent {
     border-color: #F9F9EE;
     color:#264409;}
 
+li.paper div.resumecontent div.typo {
+    font-style:oblique;
+    font-size: smaller;
+    border:3px solid #DDDDDD;
+    margin-bottom:1em;
+    padding:0.8em;
+    background:none repeat scroll 0 0 #E6EFC2;
+    border-color: #F9F9EE;
+    color:#529413;}
+}
 dl .moremenu {
     display:none;
     font-style:oblique;
